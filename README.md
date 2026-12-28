@@ -8,14 +8,14 @@ Most of my work has had open source in it somewhere. I've been a core developer 
 
 ## What I'm building
 
-| | |
+| Project | What it does |
 | :-- | :-- |
-| **[Better Helpdesk](https://github.com/better-helpdesk/better-helpdesk)** | An open-source support inbox, ticketing and lightweight CRM you install from npm. It runs inside your Next.js app, on your own database. [Site](https://better-helpdesk.com/) · [Write-up](https://angelo.dini.dev/blog/better-helpdesk/) |
-| **[Fretfall Player](https://github.com/fretfall/player)** | An arcade-style 3D note highway for Guitar Pro and MusicXML tabs, in the browser. No framework, no runtime dependencies. [Site](https://www.fretfall.com/) · [Write-up](https://angelo.dini.dev/blog/fretfall-player/) |
+| **[Better&nbsp;Helpdesk](https://github.com/better-helpdesk/better-helpdesk)** | An open-source support inbox, ticketing and lightweight CRM you install from npm. It runs inside your Next.js app, on your own database. [Site](https://better-helpdesk.com/) · [Write-up](https://angelo.dini.dev/blog/better-helpdesk/) |
+| **[Fretfall&nbsp;Player](https://github.com/fretfall/player)** | An arcade-style 3D note highway for Guitar Pro and MusicXML tabs, in the browser. No framework, no runtime dependencies. [Site](https://www.fretfall.com/) · [Write-up](https://angelo.dini.dev/blog/fretfall-player/) |
 | **[Kurszettel](https://github.com/FinalAngel/kurszettel)** | The old stock quote sheet, for your own portfolio: a daily, weekly and monthly read on the tech market as one static site. Standard-library Python, no API keys, no database. |
 | **[flowrail](https://github.com/FinalAngel/flowrail)** | Guardrails for Claude Code that hold. A hook parses every command before it runs and blocks destructive git, `rm -rf` and secrets. |
-| **[claude-annotate](https://github.com/FinalAngel/claude-annotate)** | Draw on your running localhost page, press Send, and every mark lands in Claude's session with its element and source line. |
-| **[claude-tips](https://github.com/FinalAngel/claude-tips)** | One Claude Code tip after every turn, in order, so you see them all. |
+| **[claude&#8209;annotate](https://github.com/FinalAngel/claude-annotate)** | Draw on your running localhost page, press Send, and every mark lands in Claude's session with its element and source line. |
+| **[claude&#8209;tips](https://github.com/FinalAngel/claude-tips)** | One Claude Code tip after every turn, in order, so you see them all. |
 
 ## Open source
 
